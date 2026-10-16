@@ -1,0 +1,33 @@
+{
+  "filter_a": {
+    "LexicalMemory": {
+      "pre_filter": 3033,
+      "post_filter": 2560,
+      "rejected": 473
+    },
+    "Composition": {
+      "pre_filter": 79515,
+      "post_filter": 41387,
+      "rejected": 38128
+    },
+    "Inverted": {
+      "pre_filter": 82548,
+      "post_filter": 43947,
+      "rejected": 38601
+    }
+  },
+  "filter_b": {
+    "standard_LexicalMemory_ipa_collision": 959,
+    "standard_Composition_ipa_collision": 1053,
+    "inverted_ipa_collision": 3244
+  },
+  "category_counts": {
+    "LexicalMemory": 967,
+    "Composition": 1162,
+    "Inverted": 2000
+  },
+  "n_pairs_total": 4129,
+  "n_real_pool_all": 82548,
+  "n_real_pool_valid": 43947,
+  "real_word_min_zipf": 0.0
+}

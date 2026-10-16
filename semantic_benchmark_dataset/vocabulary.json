@@ -1,0 +1,618 @@
+{
+  "schema_version": "0.1.0",
+  "schema": "vocabulary",
+  "data": [
+    {
+      "word_id": "animal_000",
+      "word_ortho": "dog",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 1127,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_001",
+      "word_ortho": "cat",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 624,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_002",
+      "word_ortho": "bird",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 325,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_003",
+      "word_ortho": "fish",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 773,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_004",
+      "word_ortho": "bear",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 873,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_005",
+      "word_ortho": "duck",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 573,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_006",
+      "word_ortho": "horse",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 725,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_007",
+      "word_ortho": "cow",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 312,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_008",
+      "word_ortho": "pig",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 246,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_009",
+      "word_ortho": "frog",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 683,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_010",
+      "word_ortho": "mouse",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 175,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "animal_011",
+      "word_ortho": "sheep",
+      "category": "ANIMAL",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 215,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_000",
+      "word_ortho": "milk",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 564,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_001",
+      "word_ortho": "juice",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 314,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_002",
+      "word_ortho": "water",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 2188,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_003",
+      "word_ortho": "cookie",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 199,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_004",
+      "word_ortho": "apple",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 348,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_005",
+      "word_ortho": "banana",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 104,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_006",
+      "word_ortho": "bread",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 362,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_007",
+      "word_ortho": "cheese",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 347,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_008",
+      "word_ortho": "cake",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 290,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_009",
+      "word_ortho": "egg",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 220,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_010",
+      "word_ortho": "soup",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 149,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "food_011",
+      "word_ortho": "rice",
+      "category": "FOOD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 155,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_000",
+      "word_ortho": "eye",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 519,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_001",
+      "word_ortho": "nose",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 493,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_002",
+      "word_ortho": "mouth",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 689,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_003",
+      "word_ortho": "ear",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 182,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_004",
+      "word_ortho": "hand",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 2541,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_005",
+      "word_ortho": "foot",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 680,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_006",
+      "word_ortho": "head",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 2802,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_007",
+      "word_ortho": "hair",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 871,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_008",
+      "word_ortho": "finger",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 373,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_009",
+      "word_ortho": "knee",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 147,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_010",
+      "word_ortho": "arm",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 569,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "body_part_011",
+      "word_ortho": "leg",
+      "category": "BODY_PART",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 261,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_000",
+      "word_ortho": "shoe",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 209,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_001",
+      "word_ortho": "sock",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "MED",
+      "corpus_freq_ortho": 70,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_002",
+      "word_ortho": "hat",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 484,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_003",
+      "word_ortho": "shirt",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 201,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_004",
+      "word_ortho": "coat",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 335,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_005",
+      "word_ortho": "dress",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 552,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_006",
+      "word_ortho": "boot",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "MED",
+      "corpus_freq_ortho": 92,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_007",
+      "word_ortho": "sweater",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "MED",
+      "corpus_freq_ortho": 55,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_008",
+      "word_ortho": "diaper",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "MED",
+      "corpus_freq_ortho": 58,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_009",
+      "word_ortho": "button",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 204,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "clothing_010",
+      "word_ortho": "pocket",
+      "category": "CLOTHING",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 206,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_000",
+      "word_ortho": "car",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 1989,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_001",
+      "word_ortho": "bus",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 338,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_002",
+      "word_ortho": "truck",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 318,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_003",
+      "word_ortho": "bike",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 148,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_004",
+      "word_ortho": "boat",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 788,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_005",
+      "word_ortho": "plane",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 290,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_006",
+      "word_ortho": "wagon",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 184,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_007",
+      "word_ortho": "stroller",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "MED",
+      "corpus_freq_ortho": 10,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "vehicle_008",
+      "word_ortho": "tractor",
+      "category": "VEHICLE",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 134,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_000",
+      "word_ortho": "cup",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 1054,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_001",
+      "word_ortho": "spoon",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 206,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_002",
+      "word_ortho": "bowl",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 203,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_003",
+      "word_ortho": "plate",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 213,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_004",
+      "word_ortho": "bottle",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 367,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_005",
+      "word_ortho": "chair",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 899,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_006",
+      "word_ortho": "table",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 1021,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_007",
+      "word_ortho": "bed",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 959,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_008",
+      "word_ortho": "blanket",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 167,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_009",
+      "word_ortho": "door",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 1463,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_010",
+      "word_ortho": "phone",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 836,
+      "split": "FAMILIAR"
+    },
+    {
+      "word_id": "household_011",
+      "word_ortho": "clock",
+      "category": "HOUSEHOLD",
+      "pos": "noun",
+      "frequency_band": "HIGH",
+      "corpus_freq_ortho": 217,
+      "split": "FAMILIAR"
+    }
+  ]
+}
